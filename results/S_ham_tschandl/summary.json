@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/S_resunetpp_seed1/best.pt",
+  "arch": "resunetpp",
+  "data_dir": "data/HAM10000/processed/with_masks",
+  "n_images": 10015,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.839438679580629,
+    "std": 0.16155853025616237,
+    "ci_low": 0.8363274330903644,
+    "ci_high": 0.842753887363954,
+    "n": 10015
+  },
+  "mdice": {
+    "mean": 0.9015348209685473,
+    "std": 0.12972141783652102,
+    "ci_low": 0.8989244069171243,
+    "ci_high": 0.9041087408487269,
+    "n": 10015
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "seed": 0,
+  "fractions": [
+    0.7,
+    0.15,
+    0.15000000000000005
+  ],
+  "images": {
+    "akiec": {
+      "train": 221,
+      "val": 56,
+      "test": 50
+    },
+    "bcc": {
+      "train": 352,
+      "val": 77,
+      "test": 85
+    },
+    "bkl": {
+      "train": 787,
+      "val": 149,
+      "test": 163
+    },
+    "df": {
+      "train": 81,
+      "val": 19,
+      "test": 15
+    },
+    "mel": {
+      "train": 785,
+      "val": 158,
+      "test": 170
+    },
+    "nv": {
+      "train": 4708,
+      "val": 970,
+      "test": 1027
+    },
+    "vasc": {
+      "train": 103,
+      "val": 21,
+      "test": 18
+    },
+    "TOTAL": {
+      "train": 7037,
+      "val": 1450,
+      "test": 1528
+    }
+  },
+  "lesions": {
+    "akiec": {
+      "train": 160,
+      "val": 34,
+      "test": 34
+    },
+    "bcc": {
+      "train": 229,
+      "val": 49,
+      "test": 49
+    },
+    "bkl": {
+      "train": 509,
+      "val": 109,
+      "test": 109
+    },
+    "df": {
+      "train": 51,
+      "val": 11,
+      "test": 11
+    },
+    "mel": {
+      "train": 430,
+      "val": 92,
+      "test": 92
+    },
+    "nv": {
+      "train": 3782,
+      "val": 810,
+      "test": 811
+    },
+    "vasc": {
+      "train": 69,
+      "val": 15,
+      "test": 14
+    },
+    "TOTAL": {
+      "train": 5230,
+      "val": 1120,
+      "test": 1120
+    }
+  }
+}

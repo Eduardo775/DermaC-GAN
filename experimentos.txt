@@ -1,0 +1,59 @@
+# =============================================================================
+# Cola de experimentos de la RTX (la lee entrenar_cola.ps1)
+# Formato:  nombre | argumentos de train_gan.py
+# La cola agrega --out-dir runs_gan/<nombre> --resume auto (no los incluyas).
+# Las lineas que empiezan con # se ignoran. Una ejecucion con summary.json se omite.
+# NO cambies los argumentos de una ejecucion ya iniciada (la reanudacion lo
+# rechaza con el codigo 4). Los comentarios van SIEMPRE en su propia linea.
+#
+# Precision: bf16 en todas las lineas (float32 no cabe en los 16 GB de la GPU).
+# Etapa 1: 150,000 iteraciones, 6,587 imagenes de las 7 clases, ADA desactivado.
+# Etapa 2: 35,000 iteraciones, 750 melanomas, ADA adaptativo, a partir del
+#          mejor modelo de la etapa 1 segun KID (best_kid.pt).
+#
+# Modelos:
+#   B1  Etapa 1 con L_seg (lambda_seg = 1.0)         -> modelo propuesto, etapa 1
+#   B2  Etapa 1 sin L_seg                            -> ablacion de L_seg, etapa 1
+#   B3  Etapa 2 con L_seg y ADA, desde B1            -> modelo propuesto completo
+#   B4  Etapa 2 sin L_seg, con ADA, desde B2         -> ablacion de L_seg, etapa 2
+#   B5  Etapa 2 con L_seg, sin ADA, desde B1         -> ablacion de ADA
+# Comparaciones (misma semilla): B1 vs B2, B3 vs B4 (L_seg) y B3 vs B5 (ADA).
+
+# =============================================================================
+
+# ----------------------------- Semilla 0 -------------------------------------
+# B2_s0: ablacion de L_seg, etapa 1
+B2_s0 | --stage 1 --preset full --no-lseg --seed 0 --bf16
+# B4_s0: ablacion de L_seg, etapa 2 (desde B2_s0)
+B4_s0 | --stage 2 --preset full --no-lseg --seed 0 --bf16 --init-from runs_gan/B2_s0/best_kid.pt
+# B1_s0: modelo propuesto, etapa 1
+B1_s0 | --stage 1 --preset full --lambda-seg 1.0 --seed 0 --bf16
+# B3_s0: modelo propuesto completo, etapa 2 (desde B1_s0)
+B3_s0 | --stage 2 --preset full --lambda-seg 1.0 --seed 0 --bf16 --init-from runs_gan/B1_s0/best_kid.pt
+# B5_s0: ablacion de ADA, etapa 2 sin ADA (desde B1_s0)
+B5_s0 | --stage 2 --preset full --lambda-seg 1.0 --ada off --seed 0 --bf16 --init-from runs_gan/B1_s0/best_kid.pt
+
+# ----------------------------- Semilla 1 -------------------------------------
+# B2_s1: ablacion de L_seg, etapa 1
+B2_s1 | --stage 1 --preset full --no-lseg --seed 1 --bf16
+# B4_s1: ablacion de L_seg, etapa 2 (desde B2_s1)
+B4_s1 | --stage 2 --preset full --no-lseg --seed 1 --bf16 --init-from runs_gan/B2_s1/best_kid.pt
+# B1_s1: modelo propuesto, etapa 1
+B1_s1 | --stage 1 --preset full --lambda-seg 1.0 --seed 1 --bf16
+# B3_s1: modelo propuesto completo, etapa 2 (desde B1_s1)
+B3_s1 | --stage 2 --preset full --lambda-seg 1.0 --seed 1 --bf16 --init-from runs_gan/B1_s1/best_kid.pt
+# B5_s1: ablacion de ADA, etapa 2 sin ADA (desde B1_s1)
+B5_s1 | --stage 2 --preset full --lambda-seg 1.0 --ada off --seed 1 --bf16 --init-from runs_gan/B1_s1/best_kid.pt
+
+# ----------------------------- Semilla 2 -------------------------------------
+# B2_s2: ablacion de L_seg, etapa 1
+B2_s2 | --stage 1 --preset full --no-lseg --seed 2 --bf16
+# B4_s2: ablacion de L_seg, etapa 2 (desde B2_s2)
+B4_s2 | --stage 2 --preset full --no-lseg --seed 2 --bf16 --init-from runs_gan/B2_s2/best_kid.pt
+# B1_s2: modelo propuesto, etapa 1
+B1_s2 | --stage 1 --preset full --lambda-seg 1.0 --seed 2 --bf16
+# B3_s2: modelo propuesto completo, etapa 2 (desde B1_s2)
+B3_s2 | --stage 2 --preset full --lambda-seg 1.0 --seed 2 --bf16 --init-from runs_gan/B1_s2/best_kid.pt
+# B5_s2: ablacion de ADA, etapa 2 sin ADA (desde B1_s2)
+B5_s2 | --stage 2 --preset full --lambda-seg 1.0 --ada off --seed 2 --bf16 --init-from runs_gan/B1_s2/best_kid.pt
+

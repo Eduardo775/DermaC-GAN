@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/S_resunetpp_seed1/best.pt",
+  "arch": "resunetpp",
+  "data_dir": "data/PH2Dataset/processed",
+  "n_images": 200,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.855216595,
+    "std": 0.1099920672196739,
+    "ci_low": 0.840006925375,
+    "ci_high": 0.870062334875,
+    "n": 200
+  },
+  "mdice": {
+    "mean": 0.917597205,
+    "std": 0.07438315921110164,
+    "ci_low": 0.9073192764999999,
+    "ci_high": 0.9275171038750001,
+    "n": 200
+  }
+}

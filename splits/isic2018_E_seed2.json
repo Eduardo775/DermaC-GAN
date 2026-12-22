@@ -1,0 +1,7 @@
+{
+  "index": "data/ISIC2018/processed/ISIC2018_train/index.csv",
+  "seed": 2,
+  "val_frac": 0.15,
+  "n_train": 2205,
+  "n_val": 389
+}

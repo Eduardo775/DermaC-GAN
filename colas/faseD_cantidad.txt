@@ -1,0 +1,30 @@
+# Fase D, parte 1. Clasificadores D4 a D6 (cantidad de sintéticas de B3), 5 semillas
+# Ordenadas por semilla. train_clf.py omite por sí mismo las ejecuciones que ya tienen summary.json.
+
+# Semilla 0
+D4_s0 | train_clf.py --name D4 --seed 0 --bf16 --synth-n 1000 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D5_s0 | train_clf.py --name D5 --seed 0 --bf16 --synth-n 2500 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D6_s0 | train_clf.py --name D6 --seed 0 --bf16 --synth-n 3923 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+
+# Semilla 1
+D4_s1 | train_clf.py --name D4 --seed 1 --bf16 --synth-n 1000 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D5_s1 | train_clf.py --name D5 --seed 1 --bf16 --synth-n 2500 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D6_s1 | train_clf.py --name D6 --seed 1 --bf16 --synth-n 3923 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+
+# Semilla 2
+D4_s2 | train_clf.py --name D4 --seed 2 --bf16 --synth-n 1000 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D5_s2 | train_clf.py --name D5 --seed 2 --bf16 --synth-n 2500 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D6_s2 | train_clf.py --name D6 --seed 2 --bf16 --synth-n 3923 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+
+# Semilla 3
+D4_s3 | train_clf.py --name D4 --seed 3 --bf16 --synth-n 1000 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D5_s3 | train_clf.py --name D5 --seed 3 --bf16 --synth-n 2500 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D6_s3 | train_clf.py --name D6 --seed 3 --bf16 --synth-n 3923 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+
+# Semilla 4
+D4_s4 | train_clf.py --name D4 --seed 4 --bf16 --synth-n 1000 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D5_s4 | train_clf.py --name D5 --seed 4 --bf16 --synth-n 2500 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+D6_s4 | train_clf.py --name D6 --seed 4 --bf16 --synth-n 3923 --synth synth/B3_s0_mel synth/B3_s1_mel synth/B3_s2_mel
+
+# Análisis con D1 a D6: la sección 3 del informe indica M_A (la mejor de D4, D5 y D6 por AUC en validación)
+ANALISIS | analyze_clf.py --runs runs_clf

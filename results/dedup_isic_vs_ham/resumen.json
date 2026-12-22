@@ -1,0 +1,31 @@
+{
+  "review_threshold": 10,
+  "corr_threshold": 0.95,
+  "min_inliers": 12,
+  "aligned_threshold": 0.9,
+  "pares": {
+    "ham10000 vs isic2018": {
+      "candidatos": 173691,
+      "duplicados": 0,
+      "imagenes_prueba": 0
+    }
+  },
+  "excluir_ham10000": 0,
+  "histograma_corr": {
+    "<0.5": 137527,
+    "0.5-0.7": 33534,
+    "0.7-0.8": 2416,
+    "0.8-0.9": 214,
+    "0.9-0.95": 0,
+    "0.95-0.98": 0,
+    ">=0.98": 0
+  },
+  "histograma_corr_alineada": {
+    "<0.3": 6026,
+    "0.3-0.5": 9,
+    "0.5-0.7": 3,
+    "0.7-0.8": 0,
+    "0.8-0.9": 0,
+    ">=0.9": 0
+  }
+}

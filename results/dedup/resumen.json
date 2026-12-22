@@ -1,0 +1,47 @@
+{
+  "review_threshold": 10,
+  "corr_threshold": 0.95,
+  "min_inliers": 12,
+  "aligned_threshold": 0.9,
+  "pares": {
+    "ph2 vs isic2018": {
+      "candidatos": 996,
+      "duplicados": 0,
+      "imagenes_prueba": 0
+    },
+    "ph2 vs ham10000": {
+      "candidatos": 3887,
+      "duplicados": 0,
+      "imagenes_prueba": 0
+    },
+    "derm7pt vs isic2018": {
+      "candidatos": 12131,
+      "duplicados": 0,
+      "imagenes_prueba": 0
+    },
+    "derm7pt vs ham10000": {
+      "candidatos": 45865,
+      "duplicados": 0,
+      "imagenes_prueba": 0
+    }
+  },
+  "excluir_ph2": 0,
+  "excluir_derm7pt": 0,
+  "histograma_corr": {
+    "<0.5": 51352,
+    "0.5-0.7": 10869,
+    "0.7-0.8": 614,
+    "0.8-0.9": 44,
+    "0.9-0.95": 0,
+    "0.95-0.98": 0,
+    ">=0.98": 0
+  },
+  "histograma_corr_alineada": {
+    "<0.3": 9056,
+    "0.3-0.5": 13,
+    "0.5-0.7": 3,
+    "0.7-0.8": 0,
+    "0.8-0.9": 0,
+    ">=0.9": 0
+  }
+}

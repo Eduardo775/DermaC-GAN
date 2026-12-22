@@ -1,0 +1,13 @@
+# Probado con Python 3.11, PyTorch 2.14, torchvision 0.29, OpenCV 4.13 y segmentation-models-pytorch 0.5.
+# Windows/Linux con GPU: instalar torch y torchvision con CUDA desde https://pytorch.org/get-started/locally/
+#   (las RTX serie 50 requieren una versión compilada con CUDA >= 12.8).
+# Mac con Apple Silicon: pip install torch torchvision (incluye MPS).
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+opencv-python-headless>=4.8
+segmentation-models-pytorch>=0.3   # segmentador independiente E (DeepLabV3+)
+lpips                              # diversity.py
+pytorch-msssim                     # diversity.py
+matplotlib                         # mosaicos_faseB.py
+pillow                             # mosaicos_faseB.py

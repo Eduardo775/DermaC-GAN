@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/S_resunetpp_seed1/best.pt",
+  "arch": "resunetpp",
+  "data_dir": "data/ISIC2018/processed/ISIC2018_train",
+  "n_images": 389,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.8345127043701799,
+    "std": 0.14887520814381222,
+    "ci_low": 0.819504452377892,
+    "ci_high": 0.8489610561053984,
+    "n": 389
+  },
+  "mdice": {
+    "mean": 0.9004604730077121,
+    "std": 0.11734952085309486,
+    "ci_low": 0.8885002974293058,
+    "ci_high": 0.9117773411311054,
+    "n": 389
+  }
+}

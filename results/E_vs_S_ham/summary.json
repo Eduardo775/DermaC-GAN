@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/E_deeplabv3plus_seed2/best.pt",
+  "arch": "deeplabv3plus",
+  "data_dir": "data/HAM10000/eval_E_vs_S",
+  "n_images": 10015,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.8523777074388417,
+    "std": 0.1519335546063273,
+    "ci_low": 0.8494444905991014,
+    "ci_high": 0.8553440327933101,
+    "n": 10015
+  },
+  "mdice": {
+    "mean": 0.9105223660509236,
+    "std": 0.1216797966690199,
+    "ci_low": 0.9082030260184722,
+    "ci_high": 0.9127659265876186,
+    "n": 10015
+  }
+}

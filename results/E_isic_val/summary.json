@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/E_deeplabv3plus_seed2/best.pt",
+  "arch": "deeplabv3plus",
+  "data_dir": "data/ISIC2018/processed/ISIC2018_train",
+  "n_images": 389,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.8472817249357326,
+    "std": 0.13886082990925308,
+    "ci_low": 0.8324299584832905,
+    "ci_high": 0.8606239612467866,
+    "n": 389
+  },
+  "mdice": {
+    "mean": 0.9093727300771208,
+    "std": 0.10779020042600342,
+    "ci_low": 0.8976263674164524,
+    "ci_high": 0.9195466048843188,
+    "n": 389
+  }
+}

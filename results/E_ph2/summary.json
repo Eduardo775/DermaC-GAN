@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/E_deeplabv3plus_seed2/best.pt",
+  "arch": "deeplabv3plus",
+  "data_dir": "data/PH2Dataset/processed",
+  "n_images": 200,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.8471832599999999,
+    "std": 0.0993570974559278,
+    "ci_low": 0.8335520723750001,
+    "ci_high": 0.8604698589999998,
+    "n": 200
+  },
+  "mdice": {
+    "mean": 0.913849805,
+    "std": 0.06417236834527915,
+    "ci_low": 0.9049850648750002,
+    "ci_high": 0.922359341375,
+    "n": 200
+  }
+}

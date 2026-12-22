@@ -1,0 +1,3 @@
+# Verificación de los umbrales de calidad del plan con las evaluaciones de la fase C ya realizadas.
+# Solo lee resultados; no genera imágenes ni vuelve a evaluar (segundos).
+UMBRALES_C | umbrales_faseC.py --etapa1 results_gan/faseC_etapa1 results_gan/faseC_div_etapa1 --etapa2 results_gan/faseC_etapa2 results_gan/faseC_div_etapa2 --out-dir results_gan/umbrales_faseC

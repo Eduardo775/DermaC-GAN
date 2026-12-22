@@ -1,0 +1,17 @@
+# Clasificadores de referencia sin sintéticas (D1 sin corrección, D2 sobremuestreo, D3 pérdida focal).
+# Reconstruida a partir de runs_clf/D{1,2,3}_s*/summary.json.
+D1_s0 | train_clf.py --name D1 --seed 0 --bf16
+D2_s0 | train_clf.py --name D2 --seed 0 --bf16 --balance sampler
+D3_s0 | train_clf.py --name D3 --seed 0 --bf16 --loss focal
+D1_s1 | train_clf.py --name D1 --seed 1 --bf16
+D2_s1 | train_clf.py --name D2 --seed 1 --bf16 --balance sampler
+D3_s1 | train_clf.py --name D3 --seed 1 --bf16 --loss focal
+D1_s2 | train_clf.py --name D1 --seed 2 --bf16
+D2_s2 | train_clf.py --name D2 --seed 2 --bf16 --balance sampler
+D3_s2 | train_clf.py --name D3 --seed 2 --bf16 --loss focal
+D1_s3 | train_clf.py --name D1 --seed 3 --bf16
+D2_s3 | train_clf.py --name D2 --seed 3 --bf16 --balance sampler
+D3_s3 | train_clf.py --name D3 --seed 3 --bf16 --loss focal
+D1_s4 | train_clf.py --name D1 --seed 4 --bf16
+D2_s4 | train_clf.py --name D2 --seed 4 --bf16 --balance sampler
+D3_s4 | train_clf.py --name D3 --seed 4 --bf16 --loss focal

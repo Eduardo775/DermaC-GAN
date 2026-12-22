@@ -1,0 +1,6 @@
+{
+  "best_epoch": 74,
+  "best_val_miou": 0.8345126897160801,
+  "epochs_run": 104,
+  "train_hours": 4.49
+}

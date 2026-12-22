@@ -1,0 +1,16 @@
+# Fase C. Calidad de las imágenes sintéticas (tres semillas)
+# Formato: NOMBRE | argumentos de python (en una sola línea)
+# Una tarea se omite si su carpeta --out-dir ya tiene summary.json.
+# Los comentarios van en su propia línea, nunca al final de una tarea.
+
+# Niveles 1 y 2 (KID, mIoU de E y S). Etapa 1: B1 y B2 sobre las 1,450 máscaras de validación
+C_etapa1 | eval_masks.py --real --kid --out-dir results_gan/faseC_etapa1 --checkpoints B1_s0=runs_gan/B1_s0/best_kid.pt B1_s1=runs_gan/B1_s1/best_kid.pt B1_s2=runs_gan/B1_s2/best_kid.pt B2_s0=runs_gan/B2_s0/best_kid.pt B2_s1=runs_gan/B2_s1/best_kid.pt B2_s2=runs_gan/B2_s2/best_kid.pt
+
+# Niveles 1 y 2. Etapa 2: B3, B4 y B5 sobre las 750 máscaras de melanoma
+C_etapa2 | eval_masks.py --real --kid --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --out-dir results_gan/faseC_etapa2 --checkpoints B3_s0=runs_gan/B3_s0/best_kid.pt B3_s1=runs_gan/B3_s1/best_kid.pt B3_s2=runs_gan/B3_s2/best_kid.pt B4_s0=runs_gan/B4_s0/best_kid.pt B4_s1=runs_gan/B4_s1/best_kid.pt B4_s2=runs_gan/B4_s2/best_kid.pt B5_s0=runs_gan/B5_s0/best_kid.pt B5_s1=runs_gan/B5_s1/best_kid.pt B5_s2=runs_gan/B5_s2/best_kid.pt
+
+# Nivel 3 (diversidad, LPIPS y MS-SSIM). Etapa 1, con resultados por grupo de clases
+C_div_etapa1 | diversity.py --by-group --out-dir results_gan/faseC_div_etapa1 --checkpoints B1_s0=runs_gan/B1_s0/best_kid.pt B1_s1=runs_gan/B1_s1/best_kid.pt B1_s2=runs_gan/B1_s2/best_kid.pt B2_s0=runs_gan/B2_s0/best_kid.pt B2_s1=runs_gan/B2_s1/best_kid.pt B2_s2=runs_gan/B2_s2/best_kid.pt
+
+# Nivel 3. Etapa 2
+C_div_etapa2 | diversity.py --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --out-dir results_gan/faseC_div_etapa2 --checkpoints B3_s0=runs_gan/B3_s0/best_kid.pt B3_s1=runs_gan/B3_s1/best_kid.pt B3_s2=runs_gan/B3_s2/best_kid.pt B4_s0=runs_gan/B4_s0/best_kid.pt B4_s1=runs_gan/B4_s1/best_kid.pt B4_s2=runs_gan/B4_s2/best_kid.pt B5_s0=runs_gan/B5_s0/best_kid.pt B5_s1=runs_gan/B5_s1/best_kid.pt B5_s2=runs_gan/B5_s2/best_kid.pt

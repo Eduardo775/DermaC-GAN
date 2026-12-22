@@ -1,0 +1,25 @@
+# Fase D, parte 2. Clasificadores D7 y D8 con la cantidad de M_A, 5 semillas
+ 
+
+# Semilla 0
+D7_s0 | train_clf.py --name D7 --seed 0 --bf16 --synth-n 2500 --synth synth/B4_s0_mel synth/B4_s1_mel synth/B4_s2_mel
+D8_s0 | train_clf.py --name D8 --seed 0 --bf16 --synth-n 2500 --synth synth/B5_s0_mel synth/B5_s1_mel synth/B5_s2_mel
+
+# Semilla 1
+D7_s1 | train_clf.py --name D7 --seed 1 --bf16 --synth-n 2500 --synth synth/B4_s0_mel synth/B4_s1_mel synth/B4_s2_mel
+D8_s1 | train_clf.py --name D8 --seed 1 --bf16 --synth-n 2500 --synth synth/B5_s0_mel synth/B5_s1_mel synth/B5_s2_mel
+
+# Semilla 2
+D7_s2 | train_clf.py --name D7 --seed 2 --bf16 --synth-n 2500 --synth synth/B4_s0_mel synth/B4_s1_mel synth/B4_s2_mel
+D8_s2 | train_clf.py --name D8 --seed 2 --bf16 --synth-n 2500 --synth synth/B5_s0_mel synth/B5_s1_mel synth/B5_s2_mel
+
+# Semilla 3
+D7_s3 | train_clf.py --name D7 --seed 3 --bf16 --synth-n 2500 --synth synth/B4_s0_mel synth/B4_s1_mel synth/B4_s2_mel
+D8_s3 | train_clf.py --name D8 --seed 3 --bf16 --synth-n 2500 --synth synth/B5_s0_mel synth/B5_s1_mel synth/B5_s2_mel
+
+# Semilla 4
+D7_s4 | train_clf.py --name D7 --seed 4 --bf16 --synth-n 2500 --synth synth/B4_s0_mel synth/B4_s1_mel synth/B4_s2_mel
+D8_s4 | train_clf.py --name D8 --seed 4 --bf16 --synth-n 2500 --synth synth/B5_s0_mel synth/B5_s1_mel synth/B5_s2_mel
+
+# Análisis final con D1 a D8 (12 pruebas con Holm)
+ANALISIS_FINAL | analyze_clf.py --runs runs_clf

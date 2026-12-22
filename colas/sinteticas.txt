@@ -1,0 +1,18 @@
+# Generación de los melanomas sintéticos para la fase D
+# 1,308 imágenes por cada uno de los 9 generadores de la etapa 2 (hasta 2 por máscara).
+# Una tarea se omite si su carpeta --out-dir ya tiene generation.json.
+
+# B3: modelo completo, para D4 a D6
+G_B3_s0 | generate.py --checkpoint runs_gan/B3_s0/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B3_s0_mel
+G_B3_s1 | generate.py --checkpoint runs_gan/B3_s1/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B3_s1_mel
+G_B3_s2 | generate.py --checkpoint runs_gan/B3_s2/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B3_s2_mel
+
+# B4: sin Lseg, para D7
+G_B4_s0 | generate.py --checkpoint runs_gan/B4_s0/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B4_s0_mel
+G_B4_s1 | generate.py --checkpoint runs_gan/B4_s1/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B4_s1_mel
+G_B4_s2 | generate.py --checkpoint runs_gan/B4_s2/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B4_s2_mel
+
+# B5: sin ADA, para D8
+G_B5_s0 | generate.py --checkpoint runs_gan/B5_s0/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B5_s0_mel
+G_B5_s1 | generate.py --checkpoint runs_gan/B5_s1/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B5_s1_mel
+G_B5_s2 | generate.py --checkpoint runs_gan/B5_s2/best_kid.pt --ids data/HAM10000/curation/stage2_train_ids.txt --class mel --n-per-mask 2 --total 1308 --mask-aug --out-dir synth/B5_s2_mel

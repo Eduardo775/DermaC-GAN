@@ -1,0 +1,43 @@
+{
+  "arch": "resunetpp",
+  "data_dir": "data/ISIC2018/processed/ISIC2018_train",
+  "splits": "splits/isic2018_S_seed1.csv",
+  "out_dir": "runs/S_resunetpp_seed1",
+  "normalization": {
+    "name": "gan",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "epochs": 200,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "weight_decay": 0.0,
+  "lr_factor": 0.5,
+  "lr_patience": 10,
+  "min_lr": 1e-06,
+  "patience": 30,
+  "seed": 1,
+  "num_workers": 4,
+  "device": "mps",
+  "bf16": false,
+  "deterministic": false,
+  "no_pretrained": false,
+  "image_size": 256,
+  "bf16_used": false,
+  "n_params": 4062993,
+  "n_train": 2205,
+  "n_val": 389,
+  "splits_sha256": "f43fdfa16e852b94fc6dacb020ca188c31c8e8f27fb78653b0f562c4c0a83c23",
+  "torch_version": "2.14.1",
+  "python_version": "3.11.17",
+  "loss": "BCEWithLogits + Dice suave por imagen (pesos 1:1)",
+  "selection_metric": "mIoU de la lesión en validación (umbral 0.5)"
+}

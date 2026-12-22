@@ -1,0 +1,21 @@
+{
+  "checkpoint": "runs/E_deeplabv3plus_seed2/best.pt",
+  "arch": "deeplabv3plus",
+  "data_dir": "data/HAM10000/processed/with_masks",
+  "n_images": 10015,
+  "threshold": 0.5,
+  "miou": {
+    "mean": 0.8694066882675986,
+    "std": 0.12997759173244397,
+    "ci_low": 0.8668586316749873,
+    "ci_high": 0.8719573037219172,
+    "n": 10015
+  },
+  "mdice": {
+    "mean": 0.9235267230154768,
+    "std": 0.0966662119838237,
+    "ci_low": 0.9216523134797804,
+    "ci_high": 0.9254052953220169,
+    "n": 10015
+  }
+}
