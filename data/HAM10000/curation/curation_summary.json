@@ -1,0 +1,24 @@
+{
+  "qc": "data/HAM10000/masks_S/qc.csv",
+  "splits": "splits/ham10000_lesion_seed0.csv",
+  "stage1_uncertain": 0.3,
+  "stage2_uncertain": 0.2,
+  "structural_flags": [
+    "flag_empty",
+    "flag_full",
+    "flag_fragmented",
+    "flag_border"
+  ],
+  "train_images": 7037,
+  "stage1": {
+    "kept": 6587,
+    "auto_excluded_non_melanoma": 415,
+    "manual_excluded_melanoma": 35
+  },
+  "stage2": {
+    "train_melanomas": 785,
+    "reviewed": 122,
+    "rejected": 35,
+    "kept": 750
+  }
+}

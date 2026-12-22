@@ -1,0 +1,12 @@
+{
+  "dataset": "ph2",
+  "size": 256,
+  "hair_removal": false,
+  "resize": "directo a size x size (INTER_AREA); sin conservar relación de aspecto",
+  "color_on_disk": "PNG estándar (se lee en RGB en el Dataset)",
+  "n_items": 200,
+  "n_ok": 200,
+  "n_problems": 0,
+  "n_missing_masks": 0,
+  "n_excluded": 0
+}
