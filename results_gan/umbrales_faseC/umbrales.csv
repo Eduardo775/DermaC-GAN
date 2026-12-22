@@ -1,0 +1,6 @@
+etapa,variante,semillas,kid_media,rho_media,rho_lpips_media,rho_msssim_media,nivel2,nivel2_semillas,nivel3,nivel3_semillas,msssim_complementario,msssim_semillas,f_media,f_semillas,f_todas_positivas,nivel1,nivel1_fmin_0.3,nivel1_fmin_0.5,nivel1_fmin_0.7
+Etapa 1,B1,"[0, 1, 2]",15.6666,1.03638,0.934602,1.11938,True,3,True,3,False,0,,,,,,,
+Etapa 1,B2,"[0, 1, 2]",16.3475,1.02418,0.947367,1.1188,True,3,True,3,False,0,,,,,,,
+Etapa 2,B3,"[0, 1, 2]",15.8961,1.02514,0.969905,1.16451,True,3,True,3,False,0,-0.127954,"[-0.2693878476828862, -0.23522414667457858, 0.12074971362382098]",False,False,False,False,False
+Etapa 2,B4,"[0, 1, 2]",13.4595,1.01117,0.972681,1.14265,True,3,True,3,False,0,0.0392959,"[-0.017687038722749206, -0.20351568909231332, 0.33909044069079414]",False,False,False,False,False
+Etapa 2,B5,"[0, 1, 2]",14.19,1.02738,0.96311,1.16596,True,3,True,3,False,0,0,"[0.0, 0.0, 0.0]",,False,,,

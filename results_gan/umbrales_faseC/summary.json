@@ -1,0 +1,126 @@
+[
+  {
+    "etapa": "Etapa 1",
+    "variante": "B1",
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "kid_media": 15.666624504531846,
+    "rho_media": 1.036384306756961,
+    "rho_lpips_media": 0.9346022710130479,
+    "rho_msssim_media": 1.1193819314338007,
+    "nivel2": true,
+    "nivel2_semillas": 3,
+    "nivel3": true,
+    "nivel3_semillas": 3,
+    "msssim_complementario": false,
+    "msssim_semillas": 0
+  },
+  {
+    "etapa": "Etapa 1",
+    "variante": "B2",
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "kid_media": 16.347539874683832,
+    "rho_media": 1.0241769310374045,
+    "rho_lpips_media": 0.9473667243972379,
+    "rho_msssim_media": 1.1188016775609668,
+    "nivel2": true,
+    "nivel2_semillas": 3,
+    "nivel3": true,
+    "nivel3_semillas": 3,
+    "msssim_complementario": false,
+    "msssim_semillas": 0
+  },
+  {
+    "etapa": "Etapa 2",
+    "variante": "B3",
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "kid_media": 15.896089801876416,
+    "rho_media": 1.025144238564432,
+    "rho_lpips_media": 0.9699048734934964,
+    "rho_msssim_media": 1.1645053338822733,
+    "nivel2": true,
+    "nivel2_semillas": 3,
+    "nivel3": true,
+    "nivel3_semillas": 3,
+    "msssim_complementario": false,
+    "msssim_semillas": 0,
+    "f_media": -0.12795409357788126,
+    "f_semillas": [
+      -0.2693878476828862,
+      -0.23522414667457858,
+      0.12074971362382098
+    ],
+    "f_todas_positivas": false,
+    "nivel1": false,
+    "nivel1_fmin_0.3": false,
+    "nivel1_fmin_0.5": false,
+    "nivel1_fmin_0.7": false
+  },
+  {
+    "etapa": "Etapa 2",
+    "variante": "B4",
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "kid_media": 13.459479565514494,
+    "rho_media": 1.01116740958644,
+    "rho_lpips_media": 0.9726812079563206,
+    "rho_msssim_media": 1.1426520754633167,
+    "nivel2": true,
+    "nivel2_semillas": 3,
+    "nivel3": true,
+    "nivel3_semillas": 3,
+    "msssim_complementario": false,
+    "msssim_semillas": 0,
+    "f_media": 0.03929590429191054,
+    "f_semillas": [
+      -0.017687038722749206,
+      -0.20351568909231332,
+      0.33909044069079414
+    ],
+    "f_todas_positivas": false,
+    "nivel1": false,
+    "nivel1_fmin_0.3": false,
+    "nivel1_fmin_0.5": false,
+    "nivel1_fmin_0.7": false
+  },
+  {
+    "etapa": "Etapa 2",
+    "variante": "B5",
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "kid_media": 14.190015871264238,
+    "rho_media": 1.027377476388666,
+    "rho_lpips_media": 0.9631099959553051,
+    "rho_msssim_media": 1.1659632784084855,
+    "nivel2": true,
+    "nivel2_semillas": 3,
+    "nivel3": true,
+    "nivel3_semillas": 3,
+    "msssim_complementario": false,
+    "msssim_semillas": 0,
+    "f_media": 0.0,
+    "f_semillas": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nivel1": false
+  }
+]
