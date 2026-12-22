@@ -1,0 +1,7 @@
+{
+  "iters": 35000,
+  "best_kid": 0.009709805683175095,
+  "best_kid_iter": 10000,
+  "final_ada_p": 0.0,
+  "finished_at": "2026-10-19T08:49:42"
+}
